@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1675922967 source:c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\main.cpp
+	<iostream>
+	<locale.h>
+	<cstdlib>
+	<fstream>
+	"Lista_Simple.h"
+
+1675918726 c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\include\lista_simple.h
+	"Nodo.h"
+	<iostream>
+
+1675921346 source:c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\src\lista_simple.cpp
+	"Lista_Simple.h"
+	<fstream>
+	<iomanip>
+	<string>
+	<vector>
+	<iostream>
+
+1675910983 source:c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\src\libro.cpp
+	"Libro.h"
+
+1675910983 c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\include\libro.h
+	<iostream>
+
+1675910983 source:c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\src\nodo.cpp
+	"Nodo.h"
+	<iostream>
+
+1675229596 c:\users\usuario\documents\trabajos uni\3ro\estructuras ll\programas\programa01\prog01\include\nodo.h
+	"Libro.h"
+
